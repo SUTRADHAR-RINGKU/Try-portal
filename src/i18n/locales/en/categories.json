@@ -1,0 +1,78 @@
+{
+  "sectionTitle": "Complaint Categories",
+  "recruitment": {
+    "title": "Recruitment Issues",
+    "points": [
+      "Unethical recruitment practices",
+      "Misleading advertisements",
+      "Discrepancies in recruitment contracts"
+    ]
+  },
+  "exploitation": {
+    "title": "Exploitation Issues",
+    "points": [
+      "Forced labor & Harassment",
+      "Human trafficking",
+      "Exploitation of migrant workers"
+    ]
+  },
+  "employment": {
+    "title": "Employment Issues",
+    "points": [
+      "Workplace mistreatment",
+      "Non-payment of wages",
+      "Contract violations",
+      "Breach of employment terms"
+    ]
+  },
+  "health": {
+    "title": "Health-Related Issues",
+    "points": [
+      "Poor healthcare access",
+      "Inadequate medical support",
+      "Occupational hazards"
+    ]
+  },
+  "repatriation": {
+    "title": "Repatriation Issues",
+    "points": [
+      "Delays in repatriation process",
+      "Financial challenges",
+      "Lack of logistical support (travel, documentation, financial)"
+    ]
+  },
+  "legal": {
+    "title": "Legal & Compensation",
+    "points": [
+      "Compensation claims & Legal disputes",
+      "Non-payment of dues",
+      "Employer non-compliance (court rulings)"
+    ]
+  },
+  "rehabilitation": {
+    "title": "Rehabilitation & Post-Repatriation Support",
+    "points": [
+      "Reintegration support",
+      "Skill development programs",
+      "Welfare assistance for returning migrants"
+    ]
+  },
+  "emergency": {
+    "title": "Emergency Needs",
+    "points": [
+      "Urgent rescue operations",
+      "Emergency financial aid",
+      "Crisis safety arrangements",
+      "Priority handling for life-threatening cases"
+    ]
+  },
+  "enquiries": {
+    "title": "Enquiries",
+    "points": [
+      "Information on recruitment processes",
+      "Support services availability",
+      "Legal rights & compensation procedures",
+      "General questions from beneficiaries"
+    ]
+  }
+}
